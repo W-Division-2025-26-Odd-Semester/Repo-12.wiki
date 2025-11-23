@@ -76,7 +76,7 @@ SI NO | NAME | ROLL NO. | USN | EMAIL ID | PHONE NUMBER
 1 | Swayam | 2368 | 01fe25bee078 | 01fe25bee078@kletech.ac.in | 6363549338
 2 | Kavya | 2323 | 01fe25bee024 | 01fe25bee024@kletech.ac.in | 6363700689
 3 | Kiran | 2348 | 01fe25bee047 | 01fe25bee047@kletech.ac.in | 6362108211
-4 | Samart | 2348 | 01fe25bee049 | 01fe25bee049@kletech.ac.in | 7975415150
+4 | Samarth | 2348 | 01fe25bee049 | 01fe25bee049@kletech.ac.in | 7975415150
 5 | Sanjana | 2324 | 01fe25bee025 | 01fe25bee025@kletech.ac.in | 9945485669
 6 | Pavan | 2342 | 01fe25bee043 | 01fe25bee043@kletech.ac.in | 8861128716
 
